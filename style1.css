@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+table thead tr th {
+    background-color: rgb(31, 159, 112);
+    color: white;
+    padding: 9px;
+    margin: 5px;
+}
+
+table tbody tr td {
+    padding: 9px;
+    margin: 7px;
+    align-items: center;
+}
+
+table thead tr th:first-child {
+    border-radius: 7px 0 0 0;
+}
+
+table thead tr th:last-child {
+    border-radius: 0 7px 0 0;
+
+}
+
+table tbody tr:nth-child(odd) td {
+    background-color: white;
+
+}
+
+table tbody tr:nth-child(even) td {
+    background-color: rgb(232, 235, 233);
+    color: rgb(31, 159, 112);
+}
+
+table tbody tr:last-child td {
+    border-bottom: 2px solid rgb(31, 159, 112);
+}
